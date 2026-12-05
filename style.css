@@ -4821,3 +4821,15 @@ body:has(.editorial-services) .editorial-services-intro h1 { text-wrap: balance;
 @media (max-width: 800px) {
   .editorial-service[id], #parentala { scroll-margin-top: 112px; }
 }
+
+
+/* ANC-03: professional credential anchor below sticky header. */
+#atestat {
+  scroll-margin-top: 120px;
+}
+
+@media (max-width: 800px) {
+  #atestat {
+    scroll-margin-top: 112px;
+  }
+}
